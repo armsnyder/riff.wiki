@@ -1,0 +1,1 @@
+Riff is a mobile application for visualizing musical influences between musical artists.
