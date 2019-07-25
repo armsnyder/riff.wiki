@@ -2,7 +2,7 @@
 
 # Mobile App
 
-The mobile application can be a mobile application or web application, capable of browsing artists and visualizing the connections between artists.
+The client application can be a mobile application or web application, capable of browsing artists and visualizing the connections between artists.
 
 # Gateway
 
